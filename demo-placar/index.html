@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Placar MS • Painel comercial</title><link rel="stylesheet" href="style.css"><body>
+<header><strong>Placar MS</strong><small>Painel comercial</small></header>
+<main><div><h1>Vendas da região.</h1><p>Compare o desempenho de equipes, filtre por mês e exporte a seleção em CSV.</p><a href="#app">Analisar equipe ↓</a></div><svg aria-hidden="true" viewBox="0 0 500 370" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><rect x="45" y="220" width="54" height="80" rx="10" opacity="0.4"/><rect x="115" y="150" width="54" height="150" rx="10" opacity="0.52"/><rect x="185" y="195" width="54" height="105" rx="10" opacity="0.64"/><rect x="255" y="95" width="54" height="205" rx="10" opacity="0.76"/><rect x="325" y="122" width="54" height="178" rx="10" opacity="0.88"/><rect x="395" y="38" width="54" height="262" rx="10" opacity="1"/></svg></main>
+<section id="app"><h2>Analisar equipe</h2><div class="grid"><label>Período<select id="month"><option value="0">Janeiro</option><option value="1">Fevereiro</option><option value="2">Março</option></select></label><label>Praça<select id="team"><option value="0">Todas</option><option value="1">Campo Grande</option><option value="2">Dourados</option><option value="3">Três Lagoas</option></select></label></div><div id="chart"></div><button onclick="downloadCSV()">Baixar CSV</button><output id="result" aria-live="polite"></output></section>
+<footer>Placar MS · Projeto demonstrativo <a href="../index.html">Ver portfólio ↗</a></footer>
+<script src="script.js"></script></body></html>

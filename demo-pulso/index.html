@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PULSO • Treino</title><link rel="stylesheet" href="style.css"><body>
+<header><strong>PULSO</strong><small>Treino</small></header>
+<main><div><h1>No seu ritmo.</h1><p>Configure blocos de atividade e descanso com um cronômetro de intervalos.</p><a href="#app">Preparar treino ↓</a></div><svg aria-hidden="true" viewBox="0 0 500 370" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><circle cx="250" cy="185" r="154" fill="currentColor"/><circle cx="250" cy="185" r="129" fill="#c6ff50"/><text id="clock" x="250" y="205" text-anchor="middle" font-size="66" font-family="monospace">00:30</text></svg></main>
+<section id="app"><h2>Preparar treino</h2><form id="calc"><div class="grid"><label>Atividade (s)<input id="work" type="number" min="1" max="599" step="1" value="30" required></label><label>Pausa (s)<input id="rest" type="number" min="1" max="599" step="1" value="10" required></label><label>Rodadas<input id="rounds" type="number" min="1" max="50" step="1" value="5" required></label></div><br><button class="primary">Iniciar do zero</button></form><button id="pause" disabled>Pausar</button><button id="reset">Zerar</button><output id="result" aria-live="polite"></output></section>
+<footer>PULSO · Projeto demonstrativo <a href="../index.html">Ver portfólio ↗</a></footer>
+<script src="script.js"></script></body></html>

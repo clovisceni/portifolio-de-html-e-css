@@ -1,0 +1,41 @@
+body{--bg:#101c30;--ink:#eef7ff;--panel:#1e304c;--accent:#83e0c5;--dark:#102538;--font:system-ui;--r:26px}
+
+*{box-sizing:border-box}
+body{margin:auto;width:min(1120px,90%);background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,sans-serif}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header,footer{padding:22px 0;border-bottom:1px solid #8886}
+footer{border-top:1px solid #8886;border-bottom:none;margin-top:55px;font-size:14px}
+header strong{font-size:25px;letter-spacing:-1px}
+small,aside{font: bold 12px/1.6 monospace;text-transform:uppercase;letter-spacing:1.6px}
+main{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:6%;padding:55px 0}
+h1,h2,h3,p{margin:0 0 18px}
+h1{font:700 clamp(46px,6.2vw,86px)/.99 var(--font);letter-spacing:-.055em;text-wrap:balance}
+h2{font: bold 32px/1.1 var(--font);letter-spacing:-1px}
+p{max-width:55ch}
+svg{display:block;width:100%;border-radius:var(--r);background:var(--accent);color:var(--dark)}
+section{padding:clamp(18px,4vw,48px);background:var(--panel);border-radius:var(--r)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(215px,100%),1fr));gap:18px}
+article,details{padding:18px 0;border-top:1px solid #8887}
+button,a,input,select{display:inline-block;font:inherit;color:inherit;border:1px solid #8889;background:transparent;border-radius:var(--r);padding:11px 16px;margin:4px 4px 4px 0;max-width:100%}
+button,a{cursor:pointer;text-decoration:none;font-weight:650}
+button:hover,a:hover{transform:translateY(-2px);box-shadow:0 3px currentColor}
+a,button.primary,button[aria-pressed=true]{background:var(--accent);color:var(--dark);border-color:transparent}
+input,select,option{background:var(--bg);min-width:0}
+label{display:grid;gap:5px;font-size:16px}
+output{display:block;margin-top:22px;white-space:pre-line;overflow-wrap:anywhere;font-size:20px;font-weight:600}
+summary{cursor:pointer;font-weight:bold}
+progress{width:100%;accent-color:var(--ink)}
+[hidden]{display:none!important}
+@media(max-width:740px){main{grid-template-columns:1fr;gap:28px;padding:32px 0}
+main svg{max-height:300px}
+header{gap:6px}
+body{font-size:16px}
+}
+@media print{button,a,header,footer,svg{display:none}
+body{color:black;background:white}
+main{display:block}
+}
+main{padding:24px 0}
+svg{max-height:190px}
+h1{font-size:48px}
+progress{accent-color:#83e0c5}
